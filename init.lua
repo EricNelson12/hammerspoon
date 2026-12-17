@@ -4,10 +4,13 @@
 hs.loadSpoon("AppSwitcher")
 spoon.AppSwitcher.apps = {
   {shortcut = "1", name = "Terminal"},
-  {shortcut = "2", name = "Visual Studio Code"},
-  -- {shortcut = "2", name = "xTool Studio"},
-  -- {shortcut = "2", name = "Pattern Projector"},
-  -- {shortcut = "2", name = "Autodesk Fusion"},
+  -- Hold Cmd+2 for 3 seconds to pick which of these it opens.
+  {shortcut = "2", choices = {
+    {name = "Visual Studio Code"},
+    {name = "xTool Studio"},
+    {name = "Pattern Projector"},
+    {name = "Autodesk Fusion"},
+  }},
   {shortcut = "3", name = "Google Chrome"},
   {shortcut = "4", name = "Slack"},
   {shortcut = "5", name = "Finder"},
